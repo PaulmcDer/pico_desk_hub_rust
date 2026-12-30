@@ -1,0 +1,4 @@
+/target
+.idea/
+*.uf2
+*.bin

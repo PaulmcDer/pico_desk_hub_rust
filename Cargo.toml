@@ -1,0 +1,20 @@
+[package]
+name = "pico_desk_hub_rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+panic-halt = "1.0"
+embassy-executor = { version = "0.9", features = ["arch-cortex-m", "executor-thread"] }
+embassy-rp = { version = "0.9", features = ["rp235xa", "time-driver", "critical-section-impl", "binary-info"] }
+embassy-time = { version = "0.5" }
+embassy-usb = { version = "0.5" }
+usbd-hid = "0.8"
+static_cell = "2.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

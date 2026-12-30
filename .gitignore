@@ -2,3 +2,4 @@
 .idea/
 *.uf2
 *.bin
+.directory
